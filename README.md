@@ -1,7 +1,6 @@
 # Hi, I'm Vipul V Suresh
 
-Program Manager with 7+ years of experience, including 4+ years leading technical programs on PTC's SaaS platform. Skilled in Stakeholder management, Business process automation, disaster recovery, incident management, security and compliance (SOC 2, penetration testing, accessibility/VPAT),
-SDLC transformation and process automation. Master's in Industrial Engineering, with a background in AI
+Program Manager with 7+ years of experience, including 4+ years leading technical programs on PTC's SaaS platform. Skilled in Stakeholder management, Business process automation, disaster recovery, incident management, SDLC transformation, security and compliance (SOC 2, penetration testing, accessibility/VPAT). Master's in Industrial Engineering, with a background in AI
 (machine learning, neural networks and deep learning).
 
 **Portfolio:** [vipulvs91.github.io](https://vipulvs91.github.io/) · **LinkedIn:** [in/svip](https://www.linkedin.com/in/svip/) · **Resume:** [PDF](https://vipulvs91.github.io/Vipul-Suresh-Resume.pdf)
