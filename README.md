@@ -1,14 +1,17 @@
 # Hi, I'm Vipul V Suresh
 
-Master's in Industrial Engineering, aspiring AI Product / Program Manager.
-I work on digital transformation and Industry 4.0 enablement.
+Program Manager with 7+ years of experience, including 4+ years leading technical programs on PTC's SaaS platform:
+disaster recovery, incident management, security and compliance (SOC 2, penetration testing, accessibility/VPAT),
+SDLC transformation and process automation. Master's in Industrial Engineering, with a background in AI
+(machine learning, neural networks and deep learning).
 
-**Portfolio:** [vipulvs91.github.io](https://vipulvs91.github.io/) · **LinkedIn:** [in/svip](https://www.linkedin.com/in/svip/)
+**Portfolio:** [vipulvs91.github.io](https://vipulvs91.github.io/) · **LinkedIn:** [in/svip](https://www.linkedin.com/in/svip/) · **Resume:** [PDF](https://vipulvs91.github.io/Vipul-Suresh-Resume.pdf)
 
 ## Selected projects
 
 | Project | What it is | Tools |
 |---|---|---|
+| [Floodriskprep.com](https://floodriskprep.com) | Urban flood-risk service, productized and launched in 36 hours | Claude Code |
 | [Database Management for Analytics](https://github.com/vipulvs91/Database-Management-for-Analytics) | Database model for drone and autonomous-vehicle medicine delivery | MySQL, MongoDB, Python, R, Tableau |
 | [Thermal Image Segmentation](https://github.com/vipulvs91/Thermal-Image-segmentation) | Semantic segmentation of infrared images | U-Net, Jupyter |
 | [LitModel](https://github.com/vipulvs91/LitModel) | Fire-incident risk classification on the Boston fire dataset | R, logistic regression |
