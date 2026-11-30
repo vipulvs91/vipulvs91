@@ -9,9 +9,10 @@ Program Manager with 7+ years of experience, including 4+ years leading technica
 
 | Project | What it is | Tools |
 |---|---|---|
+| [Thermal Image Segmentation: Revival](https://vipulvs91.github.io/projects/thermal-segmentation/) | 2020 U-Net project re-evaluated with IoU/Dice; seven-run ablation on KAIST and NUANCE thermal datasets | PyTorch, segmentation-models-pytorch, Claude Code |
 | [Floodriskprep.com](https://floodriskprep.com) | Urban flood-risk service, productized and launched in 36 hours | Claude Code |
 | [Database Management for Analytics](https://github.com/vipulvs91/Database-Management-for-Analytics) | Database model for drone and autonomous-vehicle medicine delivery | MySQL, MongoDB, Python, R, Tableau |
-| [Thermal Image Segmentation](https://github.com/vipulvs91/Thermal-Image-segmentation) | Semantic segmentation of infrared images | U-Net, Jupyter |
+| [Thermal Image Segmentation (2020)](https://github.com/vipulvs91/Thermal-Image-segmentation) | Semantic segmentation of infrared images | U-Net, Jupyter |
 | [LitModel](https://github.com/vipulvs91/LitModel) | Fire-incident risk classification on the Boston fire dataset | R, logistic regression |
 | [OneSchool App](https://github.com/vipulvs91/Digital-Product-Development-OneSchool-app) | PRD, personas and mockups for an education platform | Balsamiq |
 | [Project Management: The Monday](https://github.com/vipulvs91/Project-Management-The-Monday-) | Plan for an AI-backed smart home assistant | WBS, Gantt, PERT, RACI |
