@@ -8,6 +8,7 @@ Program Manager, currently building software products with AI. Skilled in Stakeh
 
 | Project | What it is | Tools |
 |---|---|---|
+| [Agentic Product Development Lifecycle](https://vipulvs91.github.io/projects/agentic-pdl/) | Program management playbook: 12 stages, five human gates, OKR-based metrics and one traceability spine; ships as a Claude Code skill | Program management, SAFe, Claude Code |
 | Perch (actively in development) | Interactive bird ID desktop app/game for Windows | Rust, Tauri, JavaScript, Python, Claude Code |
 | [Thermal Image Segmentation: Revival](https://vipulvs91.github.io/projects/thermal-segmentation/) | 2020 U-Net project re-evaluated with IoU/Dice; seven-run ablation on KAIST and NUANCE thermal datasets | PyTorch, segmentation-models-pytorch, Claude Code |
 | [Floodriskprep.com](https://floodriskprep.com) | Urban flood-risk service, productized and launched in 36 hours | Claude Code |
